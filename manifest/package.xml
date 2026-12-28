@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <types>
+        <members>Translate_Survey_Input</members>
+        <members>Summarize_Client_Goals</members>
+        <members>Program_Recommendation_Email</members>
+        <name>GenAiPromptTemplate</name>
+    </types>
+    <types>
+        <members>Translate_Fitness_Survey_Input</members>
+        <name>Flow</name>
+    </types>
+    <types>
+        <members>Contact.Interest_Summary__c</members>
+        <name>CustomField</name>
+    </types>
+    <version>62.0</version>
+</Package>
